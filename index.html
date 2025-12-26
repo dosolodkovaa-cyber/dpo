@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nails Slwrss - Студия маникюра</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-spa"></i> nails.slwrss
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#portfolio">Работы</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <button class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Профессиональный маникюр в Екатеринбурге</h1>
+        <a href="#booking" class="btn">Записаться онлайн</a>
+    </section>
+
+    <section id="about" class="block">
+        <h2>Обо мне</h2>
+        <div class="about-content">
+            <img src="first.jpg" alt="Дарья - мастер маникюра" class="about-img">
+            <div class="about-text">
+                <h3>Привет! Меня зовут Дарья</h3>
+                <p>Я мастер маникюра с 3-летним опытом работы. Моя философия — индивидуальный подход к каждому клиенту, безопасность и качество.</p>
+                <p>Я постоянно повышаю квалификацию, слежу за трендами и использую только профессиональные материалы.</p>
+                <p>Доверяя свои ноготки мне, вы получаете не только красоту, но и здоровье ногтей.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="block gray">
+        <h2>Мои работы</h2>
+        <p>Примеры моих работ — от классики до сложного дизайна:</p>
+        <div class="portfolio">
+            <img src="f1.jpg" alt="Пример маникюра с дизайном">
+            <img src="f2.jpg" alt="Классический французский маникюр">
+            <img src="f3.jpg" alt="Наращивание ногтей с росписью">
+        </div>
+        <p class="note">Дизайн любой сложности — от однотонного покрытия до художественной росписи и страз.</p>
+    </section>
+
+    <section id="services" class="block">
+        <h2>Услуги и цены</h2>
+        <div class="services">
+            <div class="service-column">
+                <h3><i class="fas fa-hand-sparkles"></i> МАНИКЮР</h3>
+                <ul>
+                    <li>С покрытием — <span>1800 ₽</span></li>
+                    <li>Без покрытия — <span>1000 ₽</span></li>
+                    <li>Наращивание — <span>2200 ₽</span></li>
+                    <li>Коррекция наращивания — <span>1900 ₽</span></li>
+                </ul>
+            </div>
+            <div class="service-column">
+                <h3><i class="fas fa-plus"></i> ДОПОЛНИТЕЛЬНО</h3>
+                <ul>
+                    <li>Дизайн — <span>от 150 ₽</span></li>
+                    <li>Комби-маникюр — <span>700 ₽</span></li>
+                    <li>Снятие + комби — <span>800 ₽</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="loyalty" class="block gray">
+        <h2>Карта клиента</h2>
+        <div class="loyalty">
+            <div class="loyalty-text">
+                <p>В салоне действует бонусная система:</p>
+                <ul>
+                    <li>10% на 3 посещение</li>
+                    <li>15% на 6 посещение</li>
+                    <li>20% на 10 посещение</li>
+                </ul>
+            </div>
+            <img src="cart.jpg" alt="Бонусная карта клиента" class="loyalty-img">
+        </div>
+    </section>
+
+    <section id="contacts" class="block">
+        <h2>Контакты</h2>
+        <div class="contacts">
+            <div class="contact-info">
+                <h3><i class="fas fa-map-marker-alt"></i> Адрес и время работы</h3>
+                <p>г. Екатеринбург, ул. Лучистая, д. 10<br>
+                студия «nails.slwrss»<br>
+(вход со двора, 7 этаж)</p>
+                <p>🕒 Пн–Пт: 10:00–20:00<br>
+                Сб–Вс: 11:00–19:00</p>
+                <p>Парковка: есть во дворе.</p>
+            </div>
+            <div class="contact-info">
+                <h3><i class="fas fa-phone"></i> Связь и соцсети</h3>
+                <p>Телефон: +7 (904) 675-67-88</p>
+                <p>Telegram: @nails.slwrss</p>
+                <p>WhatsApp: +7 (904) 675-67-88</p>
+                <div class="social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="block gray">
+        <h2>Запись на услугу</h2>
+        <form id="bookingForm" class="form">
+            <div class="form-group">
+                <label for="name">Имя *</label>
+                <input type="text" id="name" name="name" required minlength="2">
+                <div class="error" id="nameError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Телефон *</label>
+                <input type="tel" id="phone" name="phone" required pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" placeholder="+7 (___) ___-__-__">
+                <div class="error" id="phoneError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="service">Услуга *</label>
+                <select id="service" name="service" required>
+                    <option value="">Выберите услугу</option>
+                    <option value="manicure">Маникюр с покрытием</option>
+                    <option value="extension">Наращивание</option>
+                    <option value="design">Дизайн ногтей</option>
+                </select>
+                <div class="error" id="serviceError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="comment">Комментарий</label>
+                <textarea id="comment" name="comment" rows="3"></textarea>
+            </div>
+            
+            <button type="submit" class="btn">Записаться</button>
+        </form>
+    </section>
+
+    <section class="block">
+        <h2>Подписка на акции</h2>
+        <form id="newsletterForm" class="newsletter">
+            <input type="email" id="email" name="email" placeholder="Ваш email" required>
+            <button type="submit" class="btn-small">Подписаться</button>
+        </form>
+        <div id="newsletterMessage" class="message"></div>
+    </section>
+
+    <div id="modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modalBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Студия маникюра nails.slwrss</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
